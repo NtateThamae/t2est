@@ -1,0 +1,153 @@
+
+header nav {
+	display: flex;
+	float: right;
+	gap: 20px;
+	border-radius: 50px;
+	
+
+
+
+}
+header logo{
+	position: fixed;
+
+}
+header div a {
+	text-decoration: none;
+	background-color: #fff1;
+	border-radius: 50px;
+}
+header a:hover {
+	background-color: #fff;
+	color: #000;
+}
+button a{
+	text-decoration: none;
+	}
+button a:hover{
+	background-color: #fff;
+	color: #000;
+}
+
+*{
+	color: #fff;
+	background-color: gray;
+}
+nav button{
+	height: 20px;
+	width: 30px;
+	display: none;
+	color: #fff;
+}
+footer {
+
+	position: fixed;
+	align-content: center;
+	align-items: center;
+}
+input{
+	border-radius: 20px;
+	width: 400px;
+	height: 20px;
+}
+input[type="textarea"]{
+
+	width: 400px;
+	height: 50px;
+	border-radius: 20px;
+}
+input:focus{
+	background-color: #fff;
+	color: #000;
+}
+input[type="submit"]{
+	width: 200px;
+}
+form {
+	margin-left: auto;
+	margin-right: auto;
+}
+
+}
+
+nav input{
+	display: none;
+}
+
+.grid{
+	display: grid;
+	grid-template-columns: auto auto;
+	grid-gap: 10px;}
+
+	
+  .grid  p {
+
+	border: solid;
+	border-color: lightgray;
+	border-radius: 10px;
+	height: 80px;
+	font-size: 100%;
+}
+.cards{
+	display: grid;
+	grid-template-columns: 450px 450px ;
+	
+	gap: 2px;
+
+
+}
+.cards div {
+	border: solid;
+	border-radius: 10px;
+	border-color: lightgray;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media(max-width :460px){
+	nav button{
+		display: block;
+		color: #fff;
+	}
+	header nav a{
+		display: none;
+	}
+	.cards{
+		display: flex;
+		flex-direction: column;
+	}
+	.grid{
+		display: flex;
+		flex-direction: column;
+	}
+	.menu.active a {
+	display: block;
+}
+
+}

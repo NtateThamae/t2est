@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Contact Us</title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+	<header>
+		<logo>IWB PTY LTD</logo>
+		<nav id="menu" class="menu">
+			<div><a href="services.html">Our Services</a></div>
+			<div><a href="index.html">Home Page</a></div>
+			<button id="bar">☰</button>
+		</nav>
+
+	</header><br>
+	<h1>Contact Us</h1>
+
+<form>
+	<label>Name:</label><br>
+	<input type="text" name="name" required><br>
+	<label>Email</label><br>
+	<input type="email" name="email"><br>
+	<label>Message</label><br>
+	<input type="textarea" name="message"><br>
+	<input type="submit" name="Submit">
+
+</form>
+
+<h3>Company Info:</h3>
+<p>IWB PTY LTD, Maseru 100, Sea Point</p>
+<p>☎+266 59344532</p>
+<p>📩 IWB PTY@gmail.com</p>
+
+
+
+
+	<br>
+<footer>&copy 2023 IWB PTY LTD. All rights .<div><a href="contact.html">Contact Us</a></div></footer>
+<script>
+    const nav = document.querySelector(".menu");
+    const button = document.getElementById("bar");
+
+    button.addEventListener("click", () => {
+        nav.classList.toggle("active");
+    });
+</script>
+
+</body>
+</html>
